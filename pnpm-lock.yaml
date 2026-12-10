@@ -12,8 +12,8 @@ importers:
         specifier: ^1.7.2
         version: 1.21.1
       mapbox-gl:
-        specifier: ^3.11.1
-        version: 3.35.2
+        specifier: ^3.36.1
+        version: 3.36.1
       primeicons:
         specifier: ^7.0.0
         version: 7.0.0
@@ -816,8 +816,8 @@ packages:
     resolution: {integrity: sha512-hXdUTZYIVOt1Ex//jAQi+wTZZpUpwBj/0QsOzqegb3rGMMeJiSEu5xLHnYfBrRV4RH2+OCSOO95Is/7x1WJ4bw==}
     engines: {node: '>=10'}
 
-  mapbox-gl@3.35.2:
-    resolution: {integrity: sha512-xM+0319FNTS2iOxl0Jelousi31L+ckzOxaXKkIlelanSe2jMlRRNVv3ESezPj6eUGlTDrfaxefk5QM6wQ3ICgg==}
+  mapbox-gl@3.36.1:
+    resolution: {integrity: sha512-u63tzNky/o/jGaWEVQaq4EcZbHZ2kNwLngRvoPcxygqWibwq2s2D8BiauAg4BIc9kWoo4mdSyuNbYZ1KBuQrHw==}
 
   math-intrinsics@1.1.0:
     resolution: {integrity: sha512-/IXtbwEk5HTPyEwyKX6hGkYXxM9nbj64B+ilVJnC/R6B0pH5G4V3b0pVbL7DBj4tkhBAppbQUlf6F6Xl9LHu1g==}
@@ -1916,7 +1916,7 @@ snapshots:
     dependencies:
       semver: 7.8.6
 
-  mapbox-gl@3.35.2: {}
+  mapbox-gl@3.36.1: {}
 
   math-intrinsics@1.1.0: {}
 
